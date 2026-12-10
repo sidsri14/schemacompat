@@ -1,0 +1,1 @@
+﻿{"required":["id","currency","tenantId"],"properties":{"id":{"type":"integer"},"currency":{"type":"string","enum":["INR"]},"tenantId":{"type":"string"}}}

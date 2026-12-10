@@ -1,0 +1,1 @@
+﻿{"required":["id","amount","currency"],"properties":{"id":{"type":"string"},"amount":{"type":"integer"},"currency":{"type":"string","enum":["INR","USD"]},"note":{"type":"string"}}}

@@ -1,0 +1,32 @@
+{
+  "name": "schemacompat",
+  "version": "0.1.0",
+  "description": "Compare two versions of an event schema and classify the change as breaking or compatible",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "schemacompat": "bin/schemacompat.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "schema",
+    "events",
+    "compatibility",
+    "kafka",
+    "avro",
+    "contract"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
